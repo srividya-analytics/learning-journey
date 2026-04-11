@@ -1,12 +1,37 @@
-# My Data Analytics Journey
+# 👋 Hi, I'm Sri Vidya
 
-Hi, I’m Sri Vidya 👋  
-I am currently learning Data Analytics.
+🎓 Business Analytics Graduate | Aspiring Data Analyst
 
-Skills I am learning:
-- Excel
-- SQL
-- Power BI
-- Python (coming soon)
+I am passionate about turning data into meaningful insights and building dashboards that support business decisions.
+Currently developing my skills in data analysis, visualization, and end-to-end analytics projects.
 
-I will be uploading my projects here as I learn.
+---
+
+## 🛠️ Skills & Tools
+
+* 📊 Data Analysis: Excel, SQL
+* 📈 Visualization: Power BI
+* 🐍 Programming: Python (learning)
+* 🗄️ Databases: MySQL
+* 🔧 Tools: Git, Postman, Jira
+
+---
+
+## 📊 Projects
+
+🔹 Projects will be added here as I build real-world analytics solutions.
+
+---
+
+## 🎯 Current Focus
+
+* Improving SQL and Python skills
+* Building portfolio projects using Power BI
+* Preparing for Data Analyst roles
+
+---
+
+## 📫 Connect with me
+
+* LinkedIn: https://www.linkedin.com/in/sri-vidya-muddulur-b456251b4/
+* Email: vidyashreem84@gmail.com
