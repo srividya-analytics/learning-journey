@@ -34,4 +34,4 @@ Currently developing my skills in data analysis, visualization, and end-to-end a
 ## 📫 Connect with me
 
 * LinkedIn: https://www.linkedin.com/in/sri-vidya-muddulur-b456251b4/
-* Email: vidyashreem84@gmail.com
+* Email: srividyamuddulur@gmail.com
